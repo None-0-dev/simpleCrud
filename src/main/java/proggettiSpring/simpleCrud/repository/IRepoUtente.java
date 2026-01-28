@@ -14,7 +14,7 @@ public interface IRepoUtente extends JpaRepository<Utente, Integer> {
  * findAll()
  * 
  * findById(int id)*/
-	public Utente findById(int id);
+	//public Utente findById(int id);
  /* deleteById(int id)
  * 
  * existsById(int id)*/

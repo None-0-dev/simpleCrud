@@ -45,7 +45,7 @@ public class Avvio {
 	}
 	
 	@GetMapping("/readOne")
-	public Utente readOne(@RequestParam int id) {
+	public Optional<Utente> readOne(@RequestParam int id) {
 		return iru.findById(id);
 	}
 	
@@ -55,5 +55,13 @@ public class Avvio {
 		return "Rimozione Avvenuta con successo";
 	}
 	
-	
+	/*aggiungi 2 nuove classi model che hanno:
+	 * 	Ruolo: id , nomeRuolo
+	 * 	Account: id ,username unique,password not null,email unique
+	 * 		Mappate con @JPA
+	 * 		Perchè Hibernate e JPA sono correlate
+	 * 
+	 * 2 Interfacce CRUD:
+	 * 		
+	 * 		*/
 }
